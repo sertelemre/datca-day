@@ -1,35 +1,35 @@
 {
-  "attempted": "2026-12-10",
+  "attempted": "2026-12-11",
   "checks": [
     {
       "id": "belediye",
       "status": "ok",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "karia",
       "status": "ok",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "tsf",
       "status": "ok",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "taf",
       "status": "ok",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "biletinial-kultur",
       "status": "ok",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "biletinial-amfi",
       "status": "ok",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "biletix-kultur",
@@ -54,27 +54,27 @@
     {
       "id": "nui",
       "status": "ok",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "dadya",
       "status": "ok",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "pandora",
       "status": "ok",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "loop",
       "status": "ok",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "jollin-mugla",
       "status": "ok",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     }
   ],
   "events": [
@@ -91,7 +91,7 @@
       "schedule": "friday",
       "closeTime": "12:30",
       "sourceId": "belediye",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "891195f8f18b",
@@ -104,7 +104,7 @@
       "url": "https://jollin.com.tr/etkinlik/kadinlar-matinesi-gd938x/",
       "poster": "https://jollin.com.tr/uploads/media/d9/c2/d9c20bea-648d-42cb-aa25-d2386e90788c.webp",
       "sourceId": "nui",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "1644f557323c",
@@ -118,7 +118,7 @@
       "ticket": "https://biletino.com/tr/e-1cxg/apsolit/",
       "poster": "https://datcakariatiyatrozamani.com/assets/sezon-2026/apsolit.png",
       "sourceId": "karia",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "46aa67744c34",
@@ -131,7 +131,7 @@
       "url": "https://jollin.com.tr/etkinlik/sahin-acikgoz-canli-muzik-whkfj7/",
       "poster": "https://jollin.com.tr/uploads/media/52/9b/529b02f8-4463-4c00-a6a5-19f8e6003a45.webp",
       "sourceId": "nui",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "6a0ba8e49ac2",
@@ -159,7 +159,7 @@
       "poster": "https://s3.eu-west-1.amazonaws.com/dancevents.net/events/Ekran_g_r_nt_s__2026-10-23_173942_063pdk.webp",
       "closeTime": "00:00",
       "sourceId": "pandora",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "e8aa811447a8",
@@ -172,7 +172,7 @@
       "url": "https://jollin.com.tr/etkinlik/necdet-kaya-canli-performans-nui-sahne-ozel-fix-thxjab/",
       "poster": "https://jollin.com.tr/uploads/media/20/f8/20f861be-6b9e-4a11-94dd-27b9e78348cd.webp",
       "sourceId": "nui",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "c95b8f5672e7",
@@ -186,7 +186,7 @@
       "poster": "https://s3.eu-west-1.amazonaws.com/dancevents.net/events/Ekran_g_r_nt_s__2026-10-23_174031_eway5w.webp",
       "closeTime": "23:59",
       "sourceId": "loop",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "a6d9f5a1bb75",
@@ -200,7 +200,7 @@
       "poster": "https://s3.eu-west-1.amazonaws.com/dancevents.net/events/Ekran_g_r_nt_s__2026-10-23_173942_063pdk.webp",
       "closeTime": "00:00",
       "sourceId": "pandora",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "6d60cbb7bb2c",
@@ -211,7 +211,7 @@
       "category": "sport",
       "url": "https://mugla.tsf.org.tr/dijital-etkinlik-takvimi#tsf7-ilce-datca",
       "sourceId": "tsf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "d854c71edd54",
@@ -225,7 +225,7 @@
       "poster": "https://s3.eu-west-1.amazonaws.com/dancevents.net/events/Ekran_g_r_nt_s__2026-10-23_174031_eway5w.webp",
       "closeTime": "23:59",
       "sourceId": "loop",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "b9f276d85889",
@@ -239,7 +239,7 @@
       "closeTime": "22:00",
       "poster": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/askin-anatomisi-2025128113639698ec983d8564351bc2742d818e43122.png",
       "sourceId": "biletinial-kultur",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "3b8b20765aae",
@@ -253,7 +253,7 @@
       "poster": "https://s3.eu-west-1.amazonaws.com/dancevents.net/events/Ekran_g_r_nt_s__2026-10-23_173942_063pdk.webp",
       "closeTime": "00:00",
       "sourceId": "pandora",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "297ee5f856e8",
@@ -267,7 +267,7 @@
       "poster": "https://s3.eu-west-1.amazonaws.com/dancevents.net/events/Ekran_g_r_nt_s__2026-10-23_174031_eway5w.webp",
       "closeTime": "23:59",
       "sourceId": "loop",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "fa837ebac987",
@@ -280,7 +280,7 @@
       "url": "https://jollin.com.tr/etkinlik/yilbasi-kutlamasi-eski-45likler-orkestrasi-ile-2nqyqq/",
       "poster": "https://jollin.com.tr/uploads/media/22/2c/222ccea5-dcee-49fd-8bb0-ef7c0c63741c.webp",
       "sourceId": "dadya",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "a51f74f6dd5d",
@@ -294,7 +294,7 @@
       "poster": "https://s3.eu-west-1.amazonaws.com/dancevents.net/events/Ekran_g_r_nt_s__2026-10-23_173942_063pdk.webp",
       "closeTime": "00:00",
       "sourceId": "pandora",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "802bb84f111a",
@@ -308,7 +308,7 @@
       "poster": "https://s3.eu-west-1.amazonaws.com/dancevents.net/events/Ekran_g_r_nt_s__2026-10-23_174031_eway5w.webp",
       "closeTime": "23:59",
       "sourceId": "loop",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "8a23ba871b1e",
@@ -322,7 +322,7 @@
       "poster": "https://s3.eu-west-1.amazonaws.com/dancevents.net/events/Ekran_g_r_nt_s__2026-10-23_173942_063pdk.webp",
       "closeTime": "00:00",
       "sourceId": "pandora",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "1068217ebc06",
@@ -336,7 +336,7 @@
       "ticket": "https://biletino.com/tr/e-1cxh/gong/",
       "poster": "https://datcakariatiyatrozamani.com/assets/sezon-2026/gong.png",
       "sourceId": "karia",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "81e6b3aa0548",
@@ -350,7 +350,7 @@
       "poster": "https://s3.eu-west-1.amazonaws.com/dancevents.net/events/Ekran_g_r_nt_s__2026-10-23_174031_eway5w.webp",
       "closeTime": "23:59",
       "sourceId": "loop",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "5cbab98bddfd",
@@ -361,7 +361,7 @@
       "category": "sport",
       "url": "https://mugla.tsf.org.tr/dijital-etkinlik-takvimi#tsf7-ilce-datca",
       "sourceId": "tsf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "fa1d5da63585",
@@ -373,7 +373,7 @@
       "url": "https://datca.bel.tr/etkinlikler/21-uluslararasi-datca-acik-deniz-kis-yuzme-maratonu",
       "poster": "https://datca.bel.tr/storage/events/20260814-170339-MW1A2STP.png",
       "sourceId": "belediye",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "4b5ae7734180",
@@ -385,7 +385,7 @@
       "url": "https://datca.bel.tr/etkinlikler/8-uluslararasi-badem-cicegi-festivali",
       "poster": "https://datca.bel.tr/storage/events/20260921-142624-sRNoCfkZ.png",
       "sourceId": "belediye",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "9669fbe2a1a5",
@@ -399,7 +399,7 @@
       "ticket": "https://biletino.com/e-1dh0",
       "poster": "https://datcakariatiyatrozamani.com/assets/sezon-2027/havva.png",
       "sourceId": "karia",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "e91e0ac769b4",
@@ -410,7 +410,7 @@
       "category": "sport",
       "url": "https://mugla.tsf.org.tr/dijital-etkinlik-takvimi#tsf7-ilce-datca",
       "sourceId": "tsf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "be391e1e9ee3",
@@ -424,7 +424,7 @@
       "ticket": "https://biletino.com/e-1dh4",
       "poster": "https://datcakariatiyatrozamani.com/assets/sezon-2027/zuhal.png",
       "sourceId": "karia",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "fd81c22ae1a5",
@@ -435,7 +435,7 @@
       "category": "sport",
       "url": "https://mugla.tsf.org.tr/dijital-etkinlik-takvimi#tsf7-ilce-datca",
       "sourceId": "tsf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "8a22fd012f55",
@@ -449,7 +449,7 @@
       "ticket": "https://biletino.com/e-1dh5",
       "poster": "https://datcakariatiyatrozamani.com/assets/sezon-2027/abdullah-konus.png",
       "sourceId": "karia",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "b8500ec6cc1f",
@@ -462,7 +462,7 @@
       "category": "sport",
       "url": "https://kosu.taf.org.tr/kesifrun-datca-10k?id=191&lang=tr",
       "sourceId": "taf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "96c18e86a84f",
@@ -473,7 +473,7 @@
       "category": "sport",
       "url": "https://mugla.tsf.org.tr/dijital-etkinlik-takvimi#tsf7-ilce-datca",
       "sourceId": "tsf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "63e68b5cd19c",
@@ -487,7 +487,7 @@
       "ticket": "https://biletino.com/e-1dh9",
       "poster": "https://datcakariatiyatrozamani.com/assets/sezon-2027/metamorfoz.png",
       "sourceId": "karia",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "6b5e6fff5d2a",
@@ -498,7 +498,7 @@
       "category": "sport",
       "url": "https://mugla.tsf.org.tr/dijital-etkinlik-takvimi#tsf7-ilce-datca",
       "sourceId": "tsf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "e0da3e1ba2e8",
@@ -509,7 +509,7 @@
       "category": "sport",
       "url": "https://mugla.tsf.org.tr/dijital-etkinlik-takvimi#tsf7-ilce-datca",
       "sourceId": "tsf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     },
     {
       "id": "aeb7e3a15051",
@@ -520,7 +520,7 @@
       "category": "sport",
       "url": "https://mugla.tsf.org.tr/dijital-etkinlik-takvimi#tsf7-ilce-datca",
       "sourceId": "tsf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     }
   ],
   "archive": [
