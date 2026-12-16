@@ -13,8 +13,8 @@
     },
     {
       "id": "tsf",
-      "status": "error",
-      "checked": "2026-12-14"
+      "status": "ok",
+      "checked": "2026-12-16"
     },
     {
       "id": "taf",
@@ -23,13 +23,13 @@
     },
     {
       "id": "biletinial-kultur",
-      "status": "error",
-      "checked": "2026-12-14"
+      "status": "ok",
+      "checked": "2026-12-16"
     },
     {
       "id": "biletinial-amfi",
-      "status": "error",
-      "checked": "2026-12-14"
+      "status": "ok",
+      "checked": "2026-12-16"
     },
     {
       "id": "biletix-kultur",
@@ -156,7 +156,7 @@
       "category": "sport",
       "url": "https://mugla.tsf.org.tr/dijital-etkinlik-takvimi#tsf7-ilce-datca",
       "sourceId": "tsf",
-      "checked": "2026-12-14"
+      "checked": "2026-12-16"
     },
     {
       "id": "f43ea5140818",
@@ -197,7 +197,7 @@
       "closeTime": "22:00",
       "poster": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/askin-anatomisi-2026121212823de9d0ae2713c446c94733e9c032e7e81.jpg",
       "sourceId": "biletinial-kultur",
-      "checked": "2026-12-14"
+      "checked": "2026-12-16"
     },
     {
       "id": "3b8b20765aae",
@@ -319,7 +319,7 @@
       "category": "sport",
       "url": "https://mugla.tsf.org.tr/dijital-etkinlik-takvimi#tsf7-ilce-datca",
       "sourceId": "tsf",
-      "checked": "2026-12-14"
+      "checked": "2026-12-16"
     },
     {
       "id": "fa1d5da63585",
@@ -438,7 +438,7 @@
       "category": "sport",
       "url": "https://mugla.tsf.org.tr/dijital-etkinlik-takvimi#tsf7-ilce-datca",
       "sourceId": "tsf",
-      "checked": "2026-12-14"
+      "checked": "2026-12-16"
     },
     {
       "id": "28dc2faabcdc",
@@ -519,7 +519,7 @@
       "category": "sport",
       "url": "https://mugla.tsf.org.tr/dijital-etkinlik-takvimi#tsf7-ilce-datca",
       "sourceId": "tsf",
-      "checked": "2026-12-14"
+      "checked": "2026-12-16"
     },
     {
       "id": "58b8a5839cd5",
@@ -599,7 +599,7 @@
       "category": "sport",
       "url": "https://mugla.tsf.org.tr/dijital-etkinlik-takvimi#tsf7-ilce-datca",
       "sourceId": "tsf",
-      "checked": "2026-12-14"
+      "checked": "2026-12-16"
     },
     {
       "id": "63e68b5cd19c",
@@ -624,7 +624,7 @@
       "category": "sport",
       "url": "https://mugla.tsf.org.tr/dijital-etkinlik-takvimi#tsf7-ilce-datca",
       "sourceId": "tsf",
-      "checked": "2026-12-14"
+      "checked": "2026-12-16"
     },
     {
       "id": "e0da3e1ba2e8",
@@ -635,7 +635,7 @@
       "category": "sport",
       "url": "https://mugla.tsf.org.tr/dijital-etkinlik-takvimi#tsf7-ilce-datca",
       "sourceId": "tsf",
-      "checked": "2026-12-14"
+      "checked": "2026-12-16"
     },
     {
       "id": "aeb7e3a15051",
@@ -646,7 +646,7 @@
       "category": "sport",
       "url": "https://mugla.tsf.org.tr/dijital-etkinlik-takvimi#tsf7-ilce-datca",
       "sourceId": "tsf",
-      "checked": "2026-12-14"
+      "checked": "2026-12-16"
     }
   ],
   "archive": [
